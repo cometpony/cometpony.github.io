@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>我做的小網站</title>
+<meta name="claude:search" content="個人網站的首頁，列出站主做的小網站。目前有翻牌聊天網頁「慢慢認識」，搭配刺子繡布紋的卡片插圖。">
+<meta name="description" content="這裡收著我做的小網站。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6c3ae,#1c2342);--ink:light-dark(#222c52,#fbe3d8);--main:light-dark(#222c52,#f6c3ae);--on:light-dark(#fff,#1c2342)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "LXGW WenKai TC","Kaiti TC","BiauKai",serif}
+main{max-width:760px;margin:auto;padding:clamp(36px,9vw,72px) 20px 48px}
+h1{font-size:clamp(36px,10vw,52px);line-height:1.15;margin:0}
+h2{font-size:28px;line-height:1.2;margin:0}
+p{margin:10px 0 0}
+a{color:inherit;text-decoration:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;align-items:center;margin-top:44px}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:8px;border-radius:12px}
+svg{width:100%;display:block;border-radius:16px;box-shadow:0 5px 0 #0002;transform:rotate(-4deg);transition:transform .25s}
+a:hover svg{transform:rotate(0)}
+b{display:inline-block;margin-top:16px;background:var(--main);color:var(--on);border-radius:999px;padding:9px 24px}
+@media(prefers-reduced-motion:reduce){svg{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>我做的小網站</h1>
+  <p>想到什麼就做做看，做好的放在這裡。</p>
+  <a href="https://cometpony.github.io/slowly/">
+    <svg viewBox="0 0 220 308" aria-hidden="true"><defs><pattern id="p" width="44" height="44" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4.5 3.6"><circle r="22"/><circle cx="44" r="22"/><circle cy="44" r="22"/><circle cx="44" cy="44" r="22"/><circle cx="22" cy="22" r="22"/></g></pattern></defs><path fill="#e5a52f" d="M0 0h220v308H0z"/><path fill="url(#p)" d="M0 0h220v308H0z"/></svg>
+    <div><h2>慢慢認識</h2><p>翻一張牌，聊一個平常不會問的問題。適合剛認識的人，也適合熟朋友。</p><b>去翻牌</b></div>
+  </a>
+</main>
+</body>
+</html>
